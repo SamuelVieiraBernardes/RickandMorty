@@ -1,0 +1,22 @@
+*{
+    border: 0;
+    padding: 0;
+    margin: 0;
+    box-sizing: auto;
+}
+
+:root{
+    --color-primary:#11B0C8;
+    --color-white:#FFFFFF;
+    --color-black:#000000;
+
+    --font-size-h1: 40px;
+    --font-size-h2: 40px;
+    --font-size-capitan:20px;
+
+    --font-weight-h1: 104px;
+    --font-weight-h2: 50px;
+    --font-weight-capitan: 26px;
+
+    --font-family-primary:"Boldonse" sans-serif;
+}
